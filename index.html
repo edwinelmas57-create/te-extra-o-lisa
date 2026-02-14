@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Ti ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Tarjeta */
+.card {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: auto;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.95);
+  padding: 35px 30px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  animation: appear 2s ease;
+  overflow-y: auto;
+  max-height: 85vh;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%);
+  }
+}
+
+/* Texto */
+h1 {
+  color: #e91e63;
+  margin-bottom: 20px;
+}
+
+.poem {
+  margin-bottom: 25px;
+  font-size: 18px;
+  color: #444;
+  line-height: 1.6;
+  padding: 10px;
+  border-left: 4px solid #ff7eb3;
+}
+
+/* Firma */
+.name {
+  margin-top: 25px;
+  font-weight: bold;
+  color: #e91e63;
+  font-size: 20px;
+  opacity: 0;
+  animation: show 2s forwards;
+  animation-delay: 4s;
+}
+
+@keyframes show {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Corazones fondo */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  color: rgba(255,255,255,0.7);
+  font-size: 20px;
+  animation: float 6s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0) scale(0.7);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-110vh) scale(1.5);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Tarjeta -->
+<div class="card">
+
+  <h1>Para Ti ❤️</h1>
+
+  <!-- Poema 1 -->
+  <div class="poem">
+    🌹 Poema 1<br>
+    Desde que llegaste a mi vida,<br>
+    mi mundo cambió de color,<br>
+    ahora todo tiene sentido<br>
+    porque vive en mí tu amor.
+  </div>
+
+  <!-- Poema 2 -->
+  <div class="poem">
+    💕 Poema 2<br>
+    Te pienso en cada instante,<br>
+    en cada sueño y cada canción,<br>
+    porque mi corazón aprendió<br>
+    a latir con tu nombre y tu voz.
+  </div>
+
+  <!-- Poema 3 -->
+  <div class="poem">
+    ✨ Poema 3<br>
+    Aunque el tiempo nos separe,<br>
+    mi amor jamás se irá,<br>
+    porque lo que siento por ti<br>
+    es eterno y real.
+  </div>
+
+  <!-- Poema 4 -->
+  <div class="poem">
+    🌸 Poema 4<br>
+    Eres mi pensamiento favorito,<br>
+    mi sonrisa sin razón,<br>
+    mi lugar seguro en el mundo,<br>
+    mi más hermosa ilusión.
+  </div>
+
+  <!-- Poema 5 -->
+  <div class="poem">
+    💖 Poema 5<br>
+    Si pudiera regalarte estrellas,<br>
+    te daría todo el cielo entero,<br>
+    para que nunca olvides<br>
+    cuánto te quiero.
+  </div>
+
+  <!-- Poema 6 -->
+  <div class="poem">
+    ❤️ Poema 6<br>
+    No importa la distancia,<br>
+    ni lo que pueda pasar,<br>
+    mi amor por ti será siempre<br>
+    mi verdad.
+  </div>
+
+  <!-- Firma -->
+<div class="name">
+  — Te amo Lisa 💕<br>
+  De parte de Edwin 💖
+</div>
+
+</div>
+
+<script>
+// Corazones flotando
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 25) + "px";
+  heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 7000);
+}
+
+// Crear corazones
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
